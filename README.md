@@ -69,7 +69,7 @@ fun_fact:    Always shipping side projects to learn something new 🚀
 
 ## 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
@@ -82,7 +82,7 @@ fun_fact:    Always shipping side projects to learn something new 🚀
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=your-github-username&theme=tokyo-night&hide_border=true" width="90%"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2196F3,100:6DD5FA&height=2&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2196F3,100:6DD5FA&height=2&section=header" width="100%"/> -->
 
 ## 🚀 Featured Projects
 
